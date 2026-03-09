@@ -1,0 +1,21 @@
+{
+  "name": "neuroxess",
+  "displayName": "NeuroXess SDK",
+  "version": "0.8.2",
+  "unity": "2021.3",
+  "description": "Provides display and input support for PICO devices.",
+  "keywords": [
+    "neuroxess",
+    "picoxr",
+    "xr",
+    "vr",
+    "virtual",
+    "xreditorsubsystem"
+  ],
+  "dependencies": {
+    "com.unity.xr.management": "3.2.16",
+    "com.unity.ugui": "1.0.0",
+    "com.unity.subsystemregistration": "1.0.6",
+    "com.unity.xr.interaction.toolkit": "0.9.4-preview"
+  }
+}
